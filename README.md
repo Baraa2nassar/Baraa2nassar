@@ -6,8 +6,8 @@ I'm a Computer Science graduate of Montclair State University, based in New Jers
 
 ### Projects
 
+- **[Royal Jewelry](https://royalnjewelry.com/)**: a website I made for a family-owned gold jeweler in Paterson, NJ, with a product catalog priced at the live gold rate
 - **[Gym Log](https://github.com/Baraa2nassar/Gym.code)**: a phone-friendly tracker for push/pull/legs workouts, with progress charts (JavaScript)
-- **[TV dashboard](https://github.com/Baraa2nassar/tv-dashboard)**: an Arabic home screen for the living-room TV, with a prayer countdown, Hijri date and weather (HTML)
 - **[Philoi](https://github.com/Baraa2nassar/Philoi)**: a quiz game that tests how well friends know each other, first developed with [mhmh4](https://github.com/mhmh4) (PHP)
 - **[RemindME](https://github.com/Baraa2nassar/RemindME)**: a Discord bot that schedules messages (Python)
 
