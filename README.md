@@ -1,35 +1,29 @@
-# Baraa2nassar
- reamdMe_custom
+# Hi, I'm Baraa ✌
 
-### Hello and welcome, I'm Baraa ✌ 
-![](https://komarev.com/ghpvc/?username=Baraa2nassar&color=blue) 
+I'm a Computer Science graduate of Montclair State University, based in New Jersey. I build web apps and bots, and I also work as a documentary and interview cinematographer.
 
+[Portfolio](https://baraa2nassar.com) · [LinkedIn](https://www.linkedin.com/in/baraa2nassar/) · [YouTube](https://www.youtube.com/channel/UC8kNE4PAg6zodiZm3X6sLcg) · [Instagram](https://www.instagram.com/baraa2nassar/)
 
-## Who is Baraa? 
-- 💻 Computer Science Student at Montclair State University, Alumni
-- 🍞 Loves software development, video editing, photography, and bread
-- 🕸 interested in backend and web development
-- 🥅 Aims to leave an impact through art and tech
-- 🎈 Fun fact: My name means innocent in Arabic
+### Projects
 
+- **[Gym Log](https://github.com/Baraa2nassar/Gym.code)**: a phone-friendly tracker for push/pull/legs workouts, with progress charts (JavaScript)
+- **[TV dashboard](https://github.com/Baraa2nassar/tv-dashboard)**: an Arabic home screen for the living-room TV, with a prayer countdown, Hijri date and weather (HTML)
+- **[Philoi](https://github.com/Baraa2nassar/Philoi)**: a quiz game that tests how well friends know each other, first developed with [mhmh4](https://github.com/mhmh4) (PHP)
+- **[RemindME](https://github.com/Baraa2nassar/RemindME)**: a Discord bot that schedules messages (Python)
 
-### Some Socials:
-[<img align="left" alt="Baraa2nassar | YouTube" width="30px" src="https://cdn.discordapp.com/attachments/767632792950407179/928150170057736262/187209.png" />][youtube]
-[<img align="left" alt="Baraa2nassar | LinkedIn" width="30px" src="https://cdn.discordapp.com/attachments/767632792950407179/928150684140961802/1377213.png" />][linkedin]
-[<img align="left" alt="Baraa2nassar | Instagram" width="30px" src="https://media.discordapp.net/attachments/767632792950407179/928150883609481288/3670125.png" />][instagram]
+### Languages and tools
 
-<br />
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36" />
+</p>
 
-</details>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.postgresql.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Postgresql_elephant.svg/993px-Postgresql_elephant.svg.png" alt="bash" width="40" height="40"/> </a> <a href="https://cloud.google.com/" target="_blank"> <img src="https://media.discordapp.net/attachments/767632792950407179/927318810720100422/social-icon-google-cloud-1200-630.png?width=503&height=502" alt="bash" width="40" height="40"/> </a> <a href="https://www.tutorialspoint.com/cprogramming/index.htm" target="_blank"> <img src="https://qph.fs.quoracdn.net/main-qimg-d2696a664169d5901d8dad5b65e0dba9" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
-
-<!-- <p><img src="https://github-readme-stats.vercel.app/api?username=Baraa2nassar&show_icons=true&locale=en&theme=nord&date_format=M%20j%5B%2C%20Y%5D" alt="Baraa2nassar" /></p>
-<p><img src="https://github-readme-streak-stats.herokuapp.com/?user=Baraa2nassar&theme=nord&date_format=M%20j%5B%2C%20Y%5D" /></p>
-<!-- [![GitHub Streak](//github-readme-streak-stats.herokuapp.com?user=Baraa2nassar&theme=nord&date_format=M%20j%5B%2C%20Y%5D)] -->
-
-[youtube]: https://www.youtube.com/channel/UC8kNE4PAg6zodiZm3X6sLcg?app=desktop
-[linkedin]: https://www.linkedin.com/in/baraa2nassar/
-[instagram]: https://www.instagram.com/baraa2nassar/
-
+Fun fact: my name means "innocent" in Arabic. I also love bread. 🍞
